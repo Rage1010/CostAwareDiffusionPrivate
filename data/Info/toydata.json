@@ -1,0 +1,13 @@
+{
+    "name": "toydata",
+    "task_type": "binclass",  
+    "header": "infer",
+    "column_names": null,
+    "num_col_idx": [],   
+    "cat_col_idx": [0, 1],      
+    "target_col_idx": [],       
+    "file_type": "csv",
+    "data_path": "data/toydata/toydata.csv",
+    "val_path": null,
+    "test_path": null
+}
